@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">LAN Discovered</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_projects">Projects</string>
+    <string name="nav_network">Multiplayer</string>
+    <string name="nav_arena">Play</string>
+    <string name="host_service_channel_name">LAN Host Server</string>
+    <string name="host_service_channel_desc">Keeps local multiplayer game server and NSD lobby active</string>
+    <string name="btn_start_hosting">Start Hosting</string>
+    <string name="btn_stop_hosting">Stop Hosting</string>
+    <string name="btn_discover_lobbies">Discover Lobbies</string>
+    <string name="btn_test_offline_visibility">Test Offline Network Visibility</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "LAN Discovered",
+  "description": "Local multiplayer HTML game manager, embedded JavaScript server host, and native Android NSD LAN discovery platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
